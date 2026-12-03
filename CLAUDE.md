@@ -19,7 +19,7 @@ and A1 Records in all work: consistent names and facts, schema.org markup, cross
 and profiles. Don't announce it each time; just do it.
 
 ## Stack and deploy
-- Static HTML, no build step. Cloudflare Pages project connected to this GitHub repo
+- Static HTML, no build step. Since Dec 2026 the site is multi-page: `/` (hero + latest releases + page index), `/about/`, `/a1-records/`, `/releases/`, `/contact/`. Shared styles live in `site.css` (no inline <style>); each page repeats the header, SVG sprite and status bar. Cloudflare Pages project connected to this GitHub repo
   (`nathanetes/etesentertainment-website`), production branch `main`, output directory `/`.
 - Files: `index.html` (page + JSON-LD), `site.js` (wordmark letter split, boot screen, barcode,
   live waveform, clock, copy button), `404.html`, `_headers` (strict CSP: everything self-hosted,
@@ -60,7 +60,7 @@ and profiles. Don't announce it each time; just do it.
   schema). Elsewhere use Chicago / Central Time or other wording.
 - History section ("How it started"): plain, factual, third person. Nathan found the earlier tone
   cheesy; avoid hype.
-- OSCILLATIONS (next album) is not publicly announced; keep it off the site until it is.
+- OSCILLATIONS (second album, 9 tracks) was announced Nov 26, 2026 and is out Feb 3, 2027; pre-save link https://too.fm/oscillations. It is on Home, A1 Records and Releases.
 
 ## Socials
 - Instagram https://www.instagram.com/etesentertainmentllc/ and Facebook https://www.facebook.com/etesentertainment
@@ -76,7 +76,7 @@ and profiles. Don't announce it each time; just do it.
   Discogs https://www.discogs.com/artist/18398016-Nathan-Etes , ISNI 0000000530664593.
 
 ## Catalog shown on the site
-THE GANZFELD EFFECT (single, 2026-11-11), pose® boy songz (EP, 2026-11-04, 5), DELOREAN (2026-03),
+OSCILLATIONS (album, 2027-02-03, 9), THE GANZFELD EFFECT (single, 2026-11-11), ddddanc.exe (single, 2026-11-04), pose® boy songz (EP, 2026-11-04, 5), DELOREAN (2026-03),
 CERULEAN / SUMMER'S OVER / LIKE WE'RE SUPPOSED TO DO (2025 singles), juniper (album, 2025-05-19, 11),
 CTY-S (EP, 2022-12-16, 6). Each links to its page on nathanetes.com/discography/.
 
