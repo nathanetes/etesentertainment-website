@@ -25,6 +25,8 @@ and profiles. Don't announce it each time; just do it.
   live waveform, clock, copy button), `404.html`, `_headers` (strict CSP: everything self-hosted,
   `script-src 'self'`, no inline scripts), `fonts/` (self-hosted, OFL), `favicon.svg`,
   `robots.txt`, `sitemap.xml`.
+- The © year in the status bar is typed in each page; `site.js` raises it to the current year each January 1
+  (Central time), so it doesn't need a yearly edit. Release years and dates are separate and stay.
 - Nathan commits and pushes from Terminal. He likes a mixed workflow: Claude does big batches,
   he pastes small edits himself.
 

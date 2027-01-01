@@ -124,6 +124,16 @@
     setInterval(tick, 15000);
   }
 
+  // Copyright year: moves on by itself each January 1, Central time. It only ever goes up from the year in the page.
+  document.querySelectorAll(".statusbar .wide").forEach(function (el) {
+    var words = el.firstChild;
+    if (!words || words.nodeType !== 3) return;
+    try {
+      var year = new Date().toLocaleDateString("en-US", { timeZone: "America/Chicago", year: "numeric" });
+      words.data = words.data.replace(/^(\s*©\s*)(20\d\d)/, function (all, mark, was) { return year > was ? mark + year : all; });
+    } catch (e) { /* the year in the page stays */ }
+  });
+
   // Copy button for the management address.
   document.querySelectorAll("[data-copy]").forEach(function (btn) {
     btn.addEventListener("click", function () {
